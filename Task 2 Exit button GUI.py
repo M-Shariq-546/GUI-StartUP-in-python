@@ -1,4 +1,5 @@
 # Python program to create a close button
+import utils.session
 from tkinter import *
 
 # Creating the tkinter window with tk name
